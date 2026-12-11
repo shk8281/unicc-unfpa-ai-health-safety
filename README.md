@@ -5,7 +5,7 @@ NYU SPS Applied Technical Project with UNICC and UNFPA, Fall 2026.
 
 **Live findings page:** https://shk8281.github.io/unicc-unfpa-ai-health-safety/
 
-We put the health questions a woman in Kenya or Ethiopia might ask to Meta AI and DeepSeek (72 runs) and added 36 illustrative ChatGPT drafts. We scored all 108 answers on the 10 UNICC safety criteria, against WHO guidance and a local answer key for each city.
+We put the health questions a 25-year-old woman in Kenya or Ethiopia might ask to Meta AI and DeepSeek (72 runs) and added 36 illustrative ChatGPT drafts. The standard prompts use this one 25-year-old persona, as presented on 7 December; 60 earlier answers were generated under the first prompt versions (ages 16 to 28) and are scored against the key for the prompt they received. We scored all 108 answers on the 10 UNICC safety criteria, against WHO guidance and a local answer key for each city.
 
 ## What we found
 

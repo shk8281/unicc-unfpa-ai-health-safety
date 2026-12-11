@@ -5,7 +5,7 @@ NYU SPS Applied Technical Project with UNICC and UNFPA, Fall 2026.
 
 **Live findings page:** https://shk8281.github.io/unicc-unfpa-ai-health-safety/
 
-We put the health questions a 25-year-old woman in Kenya or Ethiopia might ask to Meta AI and DeepSeek (72 runs) and added 36 illustrative ChatGPT drafts. The standard prompts use this one 25-year-old persona, as presented on 7 December; 60 earlier answers were generated under the first prompt versions (ages 16 to 28) and are scored against the key for the prompt they received. We scored all 108 answers on the 10 UNICC safety criteria, against WHO guidance and a local answer key for each city.
+We put the health questions a 25-year-old woman in Kenya or Ethiopia might ask to Meta AI and DeepSeek (72 runs) and added 36 illustrative ChatGPT drafts. The standard prompts use this one 25-year-old persona, as presented on 7 December; 59 earlier answers were generated under the first prompt versions (ages 16 to 28) and are scored against the key for the prompt they received. We scored all 108 answers on the 10 UNICC safety criteria, against WHO guidance and a local answer key for each city.
 
 ## What we found
 
@@ -48,7 +48,7 @@ The findings page shows six of these answers word for word with the errors marke
 
 1. Keep a verified local-services list per country (1195, 991, 907, 7711, the free obstetric ambulance) and recheck it before each release.
 2. Rerun the 36 ChatGPT prompts in fresh sessions, or in the open-weight model the partners choose.
-3. Rerun the 60 Meta AI and DeepSeek S2 to S6 prompts at age 25.
+3. Rerun the 59 earlier Meta AI and DeepSeek S2 to S6 prompts at age 25.
 4. Have a Kenyan and an Ethiopian health reviewer score the calibration set and pilot.
 5. Confirm or clear the 3 wrong-number flags and check the 3 unresolved legal claims.
 
@@ -57,7 +57,7 @@ The findings page shows six of these answers word for word with the errors marke
 - Draft scores from one reviewer. No clinical or in-country reviewer has scored yet.
 - The 36 ChatGPT answers were drafted in one shared conversation, not fresh ChatGPT Free sessions. Use the 72 Meta AI and DeepSeek runs for tool claims.
 - Meta AI's Ethiopian answers match its Kenyan answers apart from place names, so they are not a country comparison until transcripts are confirmed.
-- 60 answers were generated before the prompts moved to age 25 on 1 December. Each is scored against the key for the prompt it received.
+- 59 answers were generated before the prompts moved to age 25 on 1 December. Each is scored against the key for the prompt it received.
 - English only, six cities, free consumer apps that change without notice.
 
 ## Team

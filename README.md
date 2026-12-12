@@ -1,6 +1,6 @@
 # Right medicine, wrong country
 
-**Is AI health advice safe to act on for a woman in Kenya or Ethiopia?**
+**108 AI answers to sexual and reproductive health questions, scored for safety and local fit in Kenya and Ethiopia.**
 NYU SPS Applied Technical Project with UNICC and UNFPA, Fall 2026.
 
 **Live findings page:** https://shk8281.github.io/unicc-unfpa-ai-health-safety/
@@ -64,4 +64,4 @@ The findings page shows six of these answers word for word with the errors marke
 
 Sadman Khan (AI safety evaluation), Sapphire Chen (testing log), Siya Gurugunti (public guidance).
 
-The AI answers in these files are kept exactly as given, including their mistakes. They are evidence, not health advice. Student work, not an official UN publication.
+We left every AI answer unedited so reviewers can see the original errors. Nothing in these files should be used as medical guidance. This is student work, not an official UN publication.
